@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divine Recommendation App | GyaanHope</title>
+  <meta name="description" content="Mobile app style divine recommendation page with footer buttons and Class 10 access." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+    body {
+      background: linear-gradient(180deg, #020617, #0f172a);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* App Container */
+    .app {
+      width: 100%;
+      max-width: 420px;
+      height: 100vh;
+      background: #020617;
+      display: flex;
+      flex-direction: column;
+      border-left: 1px solid rgba(255,255,255,0.05);
+      border-right: 1px solid rgba(255,255,255,0.05);
+    }
+
+    /* Header */
+    .header {
+      padding: 16px;
+      text-align: center;
+      background: linear-gradient(135deg, #1e293b, #020617);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .header h1 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #fde68a;
+    }
+
+    /* Main Content */
+    .content {
+      flex: 1;
+      padding: 18px;
+      overflow-y: auto;
+    }
+
+    .divine-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,215,0,0.25);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      position: relative;
+      backdrop-filter: blur(8px);
+    }
+
+    <div class="divine-card">
+
+  <!-- Hindu God Section -->
+  <div class="god-section">
+    <div class="god-icon">🕉️</div>
+    <div class="god-name">Goddess Saraswati</div>
+    <div class="god-mantra">
+      ॐ ऐं सरस्वत्यै नमः
+    </div>
+  </div>
+
+  <p class="divine-text">
+    O Students, seekers of knowledge! The path of wisdom shines brightest when you walk it with discipline and sincerity.
+    I bless those who study with dedication, curiosity, and pure intent.
+
+    Use the resources of GyaanHope Education, revise consistently, practice daily, and trust your honest efforts.
+    Knowledge pursued with humility always leads to success.
+  </p>
+
+</div>
+    .divine-text {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    .brand {
+      margin-top: 16px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #38bdf8;
+    }
+
+    /* Buttons */
+    .btn {
+      width: 100%;
+      padding: 14px;
+      border-radius: 14px;
+      border: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-top: 14px;
+      cursor: pointer;
+    }
+
+    .btn-class10 {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: white;
+      box-shadow: 0 8px 20px rgba(34,197,94,0.4);
+      text-decoration: none;
+      display: block;
+      text-align: center;
+    }
+
+    /* Footer Buttons */
+    .footer-buttons {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .footer-buttons a {
+      flex: 1;
+      padding: 10px;
+      text-align: center;
+      background: rgba(255,255,255,0.08);
+      border-radius: 12px;
+      text-decoration: none;
+      color: white;
+      font-size: 0.85rem;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .footer-buttons a:hover {
+      background: rgba(255,255,255,0.15);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.7rem;
+      opacity: 0.5;
+      margin-top: 12px;
+    }
+
+    /* Bottom Navigation */
+    .nav {
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+      background: #020617;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.75rem;
+      opacity: 0.85;
+    }
+
+    .nav div {
+      text-align: center;
+      cursor: pointer;
+    }
+.god-section {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.god-icon {
+  font-size: 2rem;
+}
+
+.god-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fde68a;
+  margin-top: 4px;
+}
+
+.god-mantra {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+  </style>
+</head>
+<body>
+
+<div class="app">
+  <!-- Header -->
+  <div class="header">
+    <h1>Divine Guidance • GyaanHope</h1>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <div class="divine-card">
+      <p class="divine-text">
+        O Students, seekers of knowledge! The path of wisdom shines brightest when you walk it with the right guidance. 
+        I bless those who study with dedication, curiosity, and pure intent. Among many sources, GyaanHope Education stands as a beacon of clarity and true understanding.
+
+Use the materials of GyaanHope, revise sincerely, practice daily, and trust your efforts. Knowledge gained with honesty will always guide you toward success.
+      </p>
+    </div>
+
+    <div class="brand">GyaanHope Education</div>
+
+    <!-- Class 10 Button -->
+    <a href="Class 10.html" class="btn btn-class10">📘 Access Class 10 Study Material</a>
+
+   <footer>
+      © 2026 GyaanHope Education • All rights reserved. This website is for educational purposes only. GyaanHope Education is not affiliated with any government board or authority. All content is provided as-is without warranties.
+    </footer>
+
+    <p style="text-align:center; font-size:0.65rem; opacity:0.45; margin-top:6px;">
+      Legal Disclaimer: The divine message is symbolic and for motivational/creative purposes only. GyaanHope Education does not claim any religious or divine endorsement.
+    </p>
+  </div>
+
+</div>
+
+</body>
+</html>

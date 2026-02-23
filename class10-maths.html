@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class 10 Mathematics | GyaanHope</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{background:#f8fafc;font-family:Arial,sans-serif}
+.hero{background:linear-gradient(to right,#2563eb,#16a34a);color:#fff;padding:70px 0;text-align:center}
+.chapter-card{border:none;border-radius:16px;box-shadow:0 6px 18px rgba(0,0,0,.12);transition:.25s}
+.chapter-card:hover{transform:translateY(-6px)}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="container text-center py-3">
+<h1 class="fw-bold">Class 10 – Mathematics</h1>
+<p>NCERT Chapter-wise Resources</p>
+</section>
+
+<div class="container py-3">
+<input type="text" id="searchInput" class="form-control form-control-lg" placeholder="🔍 Search Maths chapters...">
+</div>
+
+<div class="container py-4">
+<div class="row g-4">
+
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch1.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Real Numbers</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch2.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Polynomials</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch3.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Pair of Linear Equations in Two Variables</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch4.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Quadratic Equations</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch5.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Arithmetic Progressions</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch6.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Triangles</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch7.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Coordinate Geometry</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch8.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Introduction to Trigonometry</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch9.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Some Applications of Trigonometry</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch10.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Circles</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch11.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Areas Related to Circles</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch12.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Surface Areas and Volumes</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch13.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Statistics</div></a></div>
+<div class="col-md-6 chapter-item"><a href="class10-maths-ch14.html" class="text-decoration-none text-dark"><div class="card chapter-card p-4">Probability</div></a></div>
+
+</div>
+</div>
+
+<script>
+document.getElementById("searchInput").addEventListener("keyup",function(){
+let val=this.value.toLowerCase();
+document.querySelectorAll(".chapter-item").forEach(i=>{
+i.style.display=i.innerText.toLowerCase().includes(val)?"block":"none";
+});
+});
+</script>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="whatsapp-float">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Chat">
+</a>
+
+<style>
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  background: #25D366;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.whatsapp-float img {
+  width: 35px;
+  height: 35px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Mobile size */
+@media (max-width: 600px) {
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+  }
+  .whatsapp-float img {
+    width: 30px;
+    height: 30px;
+  }
+}
+</style>
+
+</body>
+</html>
